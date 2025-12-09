@@ -1,8 +1,11 @@
 import React from 'react'
+import UsersPage from './features/users/UsersPage'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <UsersPage />
+    </div>
   )
 }
 
